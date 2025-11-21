@@ -28,7 +28,7 @@ Example:
 
 📦 Installation & Setup
 1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/flight-backend.git
+git clone https://github.com/GhantaPrathyusha/flight-backend.git
 cd flight-backend
 
 2️⃣ Create virtual environment
